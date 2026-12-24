@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>WORLD CUP 2026 | Eagle Patch</title>
+    <link href="https://fonts.googleapis.com/css2?family=Exo:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <!-- POPUNDER -->
+    <script data-cfasync="false" src="https://accountut.com/1/fd20108ddf4014c7acbd548996e07810"></script>
+
+    <style>
+        :root {
+            --wc-cyan: #00f5d4;
+            --wc-magenta: #ff2a85;
+            --wc-gold: #ffd166;
+            --wc-violet: #9b5de5;
+            --wc-navy: #070b19;
+            --wc-panel: rgba(10, 17, 36, 0.82);
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            background-color: var(--wc-navy);
+            color: #fff;
+            font-family: 'Exo', sans-serif;
+        }
+
+        #bg-dinamico {
+            position: fixed;
+            inset: 0;
+            background-image: url('img/background4.webp');
+            background-size: cover;
+            background-position: center;
+            z-index: -3;
+            filter: brightness(22%) saturate(1.35) blur(6px);
+            transform: scale(1.06);
+        }
+
+        .wc-aura {
+            position: fixed;
+            inset: 0;
+            z-index: -2;
+            pointer-events: none;
+            background:
+                radial-gradient(circle at 12% 18%, rgba(0, 245, 212, 0.22), transparent 42%),
+                radial-gradient(circle at 88% 22%, rgba(255, 42, 133, 0.22), transparent 45%),
+                radial-gradient(circle at 50% 92%, rgba(255, 209, 102, 0.16), transparent 48%),
+                repeating-linear-gradient(
+                    -45deg,
+                    rgba(255, 255, 255, 0.025) 0px,
+                    rgba(255, 255, 255, 0.025) 1px,
+                    transparent 1px,
+                    transparent 14px
+                );
+        }
+
+        .slider-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 28px 18px 48px;
+            min-height: 100vh;
+            justify-content: center;
+            gap: 18px;
+        }
+
+        .wc-header {
+            position: relative;
+            padding: 14px 28px;
+            background: linear-gradient(135deg, rgba(7, 11, 25, 0.92), rgba(20, 32, 66, 0.85));
+            border-radius: 16px;
+            border: 1px solid rgba(0, 245, 212, 0.45);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.55), inset 0 0 24px rgba(0, 245, 212, 0.08);
+            backdrop-filter: blur(14px);
+            max-width: 780px;
+            width: 100%;
+        }
+
+        .wc-hosts {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.72rem;
+            font-weight: 900;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            padding: 4px 12px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 209, 102, 0.45);
+            color: var(--wc-gold);
+            margin-bottom: 8px;
+        }
+
+        .wc-hosts .dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--wc-magenta);
+        }
+
+        .titulo-superior-descarga {
+            font-size: clamp(1.25rem, 4.4vw, 2.35rem);
+            font-weight: 900;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            background: linear-gradient(
+                90deg,
+                #ffffff 0%,
+                var(--wc-cyan) 28%,
+                var(--wc-gold) 52%,
+                var(--wc-magenta) 78%,
+                #ffffff 100%
+            );
+            background-size: 250% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: flujo-wc2026 4.5s linear infinite;
+        }
+
+        @keyframes flujo-wc2026 {
+            0% { background-position: 0% center; }
+            100% { background-position: 250% center; }
+        }
+
+        .wc-meta-bar {
+            margin-top: 8px;
+            display: flex;
+            justify-content: center;
+            gap: 14px;
+            font-size: 0.78rem;
+            letter-spacing: 1.5px;
+            color: #b8c7e8;
+            text-transform: uppercase;
+        }
+
+        .wc-meta-bar span strong {
+            color: var(--wc-cyan);
+        }
+
+        .slider-main-area {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+            width: 100%;
+            max-width: 1160px;
+        }
+
+        .wc-frame-shell {
+            width: 100%;
+            max-width: 760px;
+            padding: 3px;
+            border-radius: 20px;
+            background: linear-gradient(125deg, var(--wc-cyan), var(--wc-gold), var(--wc-magenta));
+            box-shadow: 0 18px 45px rgba(0, 0, 0, 0.65), 0 0 32px rgba(0, 245, 212, 0.22);
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .img-wrapper {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            overflow: hidden;
+            border-radius: 17px;
+            position: relative;
+            background: #090d1a;
+            clip-path: polygon(0 0, 96% 0, 100% 14%, 100% 100%, 4% 100%, 0 86%);
+        }
+
+        .img-main {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: opacity 0.35s ease;
+        }
+
+        .wc-badge-counter {
+            position: absolute;
+            top: 12px;
+            left: 14px;
+            padding: 5px 11px;
+            border-radius: 8px;
+            background: rgba(7, 11, 25, 0.82);
+            border: 1px solid rgba(0, 245, 212, 0.5);
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            color: var(--wc-cyan);
+        }
+
+        .nav-btn {
+            background: linear-gradient(180deg, rgba(16, 28, 58, 0.92), rgba(7, 11, 25, 0.95));
+            border: 2px solid var(--wc-cyan);
+            color: #fff;
+            border-radius: 14px;
+            width: 52px;
+            height: 64px;
+            font-size: 1.35rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.25s ease;
+            flex-shrink: 0;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+        }
+
+        .nav-btn:hover {
+            background: var(--wc-cyan);
+            color: #070b19;
+            transform: translateY(-2px);
+            box-shadow: 0 0 22px rgba(0, 245, 212, 0.65);
+        }
+
+        .wc-thumbs {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            justify-content: center;
+            max-width: 760px;
+        }
+
+        .wc-thumb {
+            width: 68px;
+            aspect-ratio: 16 / 9;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 2px solid rgba(255, 255, 255, 0.18);
+            opacity: 0.55;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            background: #0d1428;
+            padding: 0;
+        }
+
+        .wc-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .wc-thumb.activa,
+        .wc-thumb:hover {
+            opacity: 1;
+            border-color: var(--wc-gold);
+            transform: translateY(-2px);
+            box-shadow: 0 0 14px rgba(255, 209, 102, 0.45);
+        }
+
+        .descarga-container {
+            position: relative;
+            background: var(--wc-panel);
+            backdrop-filter: blur(14px);
+            padding: 22px;
+            border-radius: 18px;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-top: 4px solid var(--wc-magenta);
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            width: 100%;
+            max-width: 760px;
+            box-shadow: 0 16px 36px rgba(0, 0, 0, 0.55);
+        }
+
+        .btn-descargar {
+            position: relative;
+            text-decoration: none;
+            padding: 13px 22px;
+            border: 2px solid var(--wc-cyan);
+            border-radius: 10px;
+            font-family: 'Exo', sans-serif;
+            font-weight: 900;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: all 0.25s ease;
+            background: rgba(12, 22, 46, 0.9);
+            color: var(--wc-cyan);
+            white-space: nowrap;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .btn-descargar:nth-child(2) {
+            border-color: var(--wc-gold);
+            color: var(--wc-gold);
+        }
+
+        .btn-descargar:nth-child(3) {
+            border-color: var(--wc-magenta);
+            color: #ff7ab6;
+        }
+
+        .btn-descargar:nth-child(4) {
+            border-color: var(--wc-violet);
+            color: #d0a9ff;
+        }
+
+        .btn-descargar:hover:not(.desbloqueado) {
+            transform: translateY(-2px);
+            background: var(--wc-cyan);
+            color: #070b19;
+            box-shadow: 0 0 22px rgba(0, 245, 212, 0.45);
+        }
+
+        .btn-descargar:nth-child(2):hover:not(.desbloqueado) {
+            background: var(--wc-gold);
+            color: #070b19;
+            box-shadow: 0 0 22px rgba(255, 209, 102, 0.45);
+        }
+
+        .btn-descargar:nth-child(3):hover:not(.desbloqueado) {
+            background: var(--wc-magenta);
+            color: #fff;
+            box-shadow: 0 0 22px rgba(255, 42, 133, 0.45);
+        }
+
+        .btn-descargar:nth-child(4):hover:not(.desbloqueado) {
+            background: var(--wc-violet);
+            color: #fff;
+            box-shadow: 0 0 22px rgba(155, 93, 229, 0.5);
+        }
+
+        .ad-lateral {
+            width: 160px;
+            height: 300px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(7, 11, 25, 0.55);
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .ad-nativo-box {
+            width: 100%;
+            max-width: 760px;
+            background: rgba(7, 11, 25, 0.72);
+            border-radius: 14px;
+            padding: 12px;
+            border: 1px solid rgba(0, 245, 212, 0.22);
+        }
+
+        @media (max-width: 980px) {
+            .ad-lateral { display: none; }
+        }
+
+        @media (max-width: 600px) {
+            .slider-main-area { gap: 8px; }
+            .nav-btn { width: 42px; height: 50px; font-size: 1.1rem; border-radius: 10px; }
+            .wc-thumb { width: 52px; }
+            .descarga-container { grid-template-columns: 1fr; padding: 16px; }
+            .btn-descargar { font-size: 0.95rem; padding: 14px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="bg-dinamico"></div>
+    <div class="wc-aura"></div>
+
+    <div class="slider-container">
+        <div class="wc-header" id="contenedor-titulo">
+            <div class="wc-hosts">
+                <span>CAN</span><span class="dot"></span><span>USA</span><span class="dot"></span><span>MEX</span>
+            </div>
+            <h1 class="titulo-superior-descarga" id="texto-titulo">EAGLE PATCH: FIFA WORLD CUP 2026</h1>
+            <div class="wc-meta-bar">
+                <span>Edición <strong>26</strong></span>
+                <span>•</span>
+                <span>PPSSPP Mod</span>
+            </div>
+        </div>
+
+        <div class="slider-main-area">
+            <!-- BANNER 160x300 LATERAL -->
+            <div class="ad-lateral">
+                <script>
+                  atOptions = {
+                    'key' : '031ee2eba1b152002a637ea302662bfb',
+                    'format' : 'iframe',
+                    'height' : 300,
+                    'width' : 160,
+                    'params' : {}
+                  };
+                </script>
+                <script src="https://bellnewyork.org/22/031ee2eba1b152002a637ea302662bfb"></script>
+            </div>
+
+            <button class="nav-btn prev" id="btn-prev" onclick="cambiarVersion(-1)" aria-label="Anterior">&#10094;</button>
+            
+            <div class="wc-frame-shell" id="borde-imagen">
+                <div class="img-wrapper">
+                    <img id="img-patch" src="" alt="Captura World Cup 2026" class="img-main">
+                    <div class="wc-badge-counter" id="contador-slide">01 / 08</div>
+                </div>
+            </div>
+
+            <button class="nav-btn next" id="btn-next" onclick="cambiarVersion(1)" aria-label="Siguiente">&#10095;</button>
+        </div>
+
+        <div class="wc-thumbs" id="thumbs-container"></div>
+
+        <div class="descarga-container" id="cuadro-info">
+            <a id="link-iso" href="#" onclick="activarSmartLink(event, URL_ISO)" class="btn-descargar">DESCARGAR ISO</a>
+            <a id="link-texturas" href="#" onclick="activarSmartLink(event, URL_TEXTURAS)" class="btn-descargar">TEXTURAS</a>
+            <a id="link-savedata" href="#" onclick="activarSmartLink(event, URL_SAVEDATA)" class="btn-descargar">SAVEDATA</a>
+            <a id="link-camaras" href="camera-editor.html" class="btn-descargar">🎥 CÁMARAS</a>
+        </div>
+
+        <!-- BANNER NATIVO DEBAJO DE LOS BOTONES -->
+        <div class="ad-nativo-box">
+            <script async="async" data-cfasync="false" src="https://bellnewyork.org/21/3fd56beca00bc05da24c1c9df1e5d75a"></script>
+            <div id="container-3fd56beca00bc05da24c1c9df1e5d75a"></div>
+        </div>
+    </div>
+
+    <!-- BARRA SOCIAL -->
+    <script data-cfasync="false" src="https://bellnewyork.org/14/088823f0b388f5b2fc43b877b189b6d8"></script>
+
+    <script>
+        // --- 1. CONFIGURACIÓN DE ENLACES ÚNICOS Y SMARTLINK ---
+        const URL_ISO = "https://descargas.theeaglepatch.com/202623120542.cso";
+        const URL_TEXTURAS = "https://descargas.theeaglepatch.com/EAWCP2026.rar"; // Pega aquí tu enlace de texturas
+        const URL_SAVEDATA = "https://descargas.theeaglepatch.com/EAWCP202600001000.rar"; // Pega aquí tu enlace de savedata
+        const URL_CAMARAS = "camera-editor.html";
+        const URL_SMARTLINK = "https://ardance.org/4/8c8952f362c31b9cabf51caddb76ca29";
+
+        let enlaceDesbloqueado = {};
+
+        function activarSmartLink(e, urlDescarga) {
+            if (!urlDescarga || urlDescarga === "#") return;
+            e.preventDefault();
+
+            const boton = e.currentTarget;
+
+            if (enlaceDesbloqueado[urlDescarga]) {
+                window.location.href = urlDescarga;
+                return;
+            }
+
+            window.open(URL_SMARTLINK, '_blank');
+
+            let segundos = 4;
+            boton.style.pointerEvents = "none";
+            boton.style.opacity = "0.75";
+            boton.innerText = `⏳ VALIDANDO (${segundos}s)...`;
+
+            const cuentaRegresiva = setInterval(() => {
+                segundos--;
+                if (segundos > 0) {
+                    boton.innerText = `⏳ ESPERA ${segundos}s...`;
+                } else {
+                    clearInterval(cuentaRegresiva);
+                    enlaceDesbloqueado[urlDescarga] = true;
+                    boton.classList.add('desbloqueado');
+                    boton.style.pointerEvents = "auto";
+                    boton.style.opacity = "1";
+                    boton.style.background = "#00f5d4";
+                    boton.style.color = "#070b19";
+                    boton.style.borderColor = "#00f5d4";
+                    boton.innerText = "✅ TOCA PARA DESCARGAR";
+                }
+            }, 1000);
+        }
+
+        // --- 2. CAPTURAS DE PANTALLA ---
+        const versiones = [
+            { titulo: "FIFA WORLD CUP 2026", img: "img/wcp20261.webp", accent: "#00f5d4" },
+            { titulo: "FIFA WORLD CUP 2026", img: "img/wcp20262.webp", accent: "#ffd166" },
+            { titulo: "FIFA WORLD CUP 2026", img: "img/wcp20263.webp", accent: "#ff2a85" },
+            { titulo: "FIFA WORLD CUP 2026", img: "img/wcp20264.webp", accent: "#00f5d4" },
+            { titulo: "FIFA WORLD CUP 2026", img: "img/wcp20265.webp", accent: "#ffd166" },
+            { titulo: "FIFA WORLD CUP 2026", img: "img/wcp20266.webp", accent: "#ff2a85" },
+            { titulo: "FIFA WORLD CUP 2026", img: "img/wcp20267.webp", accent: "#00f5d4" },
+            { titulo: "FIFA WORLD CUP 2026", img: "img/wcp20268.webp", accent: "#ffd166" }
+        ];
+
+        let index = 0;
+        let timer;
+
+        function renderThumbs() {
+            const thumbsBox = document.getElementById('thumbs-container');
+            thumbsBox.innerHTML = '';
+            versiones.forEach((v, i) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'wc-thumb' + (i === index ? ' activa' : '');
+                btn.innerHTML = `<img src="${v.img}" alt="Miniatura ${i + 1}">`;
+                btn.onclick = () => {
+                    index = i;
+                    actualizarPagina();
+                    reiniciarTimer();
+                };
+                thumbsBox.appendChild(btn);
+            });
+        }
+
+        function actualizarPagina() {
+            const v = versiones[index];
+            const imgElement = document.getElementById('img-patch');
+            const shell = document.getElementById('borde-imagen');
+            const infoBox = document.getElementById('cuadro-info');
+            const textoTitulo = document.getElementById('texto-titulo');
+            const contador = document.getElementById('contador-slide');
+
+            document.getElementById('link-iso').href = URL_ISO || "#";
+            document.getElementById('link-texturas').href = URL_TEXTURAS || "#";
+            document.getElementById('link-savedata').href = URL_SAVEDATA || "#";
+            document.getElementById('link-camaras').href = URL_CAMARAS || "#";
+
+            imgElement.style.opacity = 0;
+
+            setTimeout(() => {
+                imgElement.src = v.img;
+                textoTitulo.innerText = "EAGLE PATCH: " + v.titulo;
+                contador.innerText = `${String(index + 1).padStart(2, '0')} / ${String(versiones.length).padStart(2, '0')}`;
+                infoBox.style.borderTopColor = v.accent;
+                shell.style.boxShadow = `0 18px 45px rgba(0, 0, 0, 0.65), 0 0 34px ${v.accent}38`;
+                renderThumbs();
+                imgElement.style.opacity = 1;
+            }, 250);
+        }
+
+        function cambiarVersion(n) {
+            index = (index + n + versiones.length) % versiones.length;
+            actualizarPagina();
+            reiniciarTimer();
+        }
+
+        function iniciarTimer() { timer = setInterval(() => cambiarVersion(1), 5000); }
+        function reiniciarTimer() { clearInterval(timer); iniciarTimer(); }
+
+        actualizarPagina();
+        iniciarTimer();
+    </script>
+</body>
+</html>
+```[cite: 10]
