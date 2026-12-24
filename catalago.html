@@ -5,14 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Eagle Patch - Catálogo Oficial</title>
     
-    <script>
-        (function() {
-            var ref = document.referrer;
-            if (!ref || (ref.indexOf("theeaglepatch.com") === -1 && ref.indexOf("index.html") === -1)) {
-                window.location.href = "https://theeaglepatch.com/";
-            }
-        })();
-    </script>
 
     <!-- POPUNDER -->
     <script data-cfasync="false" src="https://accountut.com/1/fd20108ddf4014c7acbd548996e07810"></script>
@@ -199,6 +191,16 @@
                 color: "#ff4444"
             },
             {
+                title: "WORDL CUP 2026",
+                desc: "Revive la emocion de la copa mundial de la FIFA con eagle patch V. World cup 2026",
+                img: "img/wcp2026.webp",
+                bg: "img/background4.webp",
+                link: "wcp2026.html",
+                color: "#00f5d4",
+                borderColor: "#ff2a85",
+                shadow: "0 0 28px rgba(0, 245, 212, 0.35), 0 0 42px rgba(255, 42, 133, 0.25)"
+            },
+            {
                 title: "COPA AMÉRICA 2024",
                 desc: "Toda la pasión del continente con las selecciones de CONMEBOL y CONCACAF totalmente licenciadas y actualizadas.",
                 img: "img/CA24.webp",
@@ -251,9 +253,9 @@
                 btnLink.href = v.link;
 
                 document.getElementById('patch-title').style.color = v.color;
-                frame.style.borderColor = v.color;
-                frame.style.boxShadow = `0 0 30px ${v.color}55`;
-                info.style.borderLeftColor = v.color;
+                frame.style.borderColor = v.borderColor || v.color;
+                frame.style.boxShadow = v.shadow || `0 0 30px ${v.color}55`;
+                info.style.borderLeftColor = v.borderColor || v.color;
                 
                 const todosLosBotones = [...btnsNav, btnLink];
                 
